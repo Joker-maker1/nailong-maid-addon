@@ -6,14 +6,12 @@
 **适用 Minecraft 1.20.1 · Forge 47.x · 已实测车万女仆 1.5.2**
 
 [前往 GitHub Releases 下载](https://github.com/Joker-maker1/nailong-maid-addon/releases)
-![Uploading image.png…]()
-
-
 ## 扩展内容
 
 - **奶龙模型**保留了大肚肚、短腿和尾巴，用方块和阶梯轮廓做出圆润的外形。
 - **奶龙魂符**可以直接放出已驯服的奶龙。它使用车万女仆的原有属性、任务和背包，也可以用空魂符收回。
 - **8 句视频原声**配有头顶文字气泡。初次放出、空手互动、进食和待机会触发相应语音。
+<img width="1440" height="760" alt="image" src="https://github.com/user-attachments/assets/81c5dfa2-c1fc-4c5b-a616-96b6cf759ba4" />
 
 ## 下载与安装
 
