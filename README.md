@@ -6,6 +6,8 @@
 **适用 Minecraft 1.20.1 · Forge 47.x · 已实测车万女仆 1.5.2**
 
 [前往 GitHub Releases 下载](https://github.com/Joker-maker1/nailong-maid-addon/releases)
+<img width="201" height="177" alt="image" src="https://github.com/user-attachments/assets/a07467ea-2e77-41e9-8231-e996e2618657" />
+
 
 ## 扩展内容
 
